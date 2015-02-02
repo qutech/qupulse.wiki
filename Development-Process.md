@@ -1,6 +1,6 @@
 # Development Process
 
-Our development process is a flavor of [agile software development], that organizes design, implementation, and communication through tickets (or “issues” in GitHub lingo). The general rules are that every desired software capability should be documented as a *feature* in a ticket, that work on features should be refined into *task* tickets assigned to iterative *sprints* of four weeks length, and that every commit should correspond to a task.
+Our development process is a flavor of [agile software development](http://en.wikipedia.org/wiki/Agile_software_development), that organizes design, implementation, and communication through tickets (or “issues” in GitHub lingo). The general rules are that every desired software capability should be documented as a *feature* in a ticket, that work on features should be refined into *task* tickets assigned to iterative *sprints* of four weeks length, and that every commit should correspond to a task.
 
 ## Features and Tasks
 
