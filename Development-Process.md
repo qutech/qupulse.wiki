@@ -14,6 +14,14 @@ The key purpose of a sprint meeting is to discuss new feature requests and to se
 
 ![](https://raw.githubusercontent.com/qutech/qc-toolkit/master/doc/development_process_sprint.png)
 
+## Documenting Features with User Stories
+
+A user story is a short prosaic description of a function or property of a system from the viewpoint of the system’s user, such as a developer using a library or a user interfacing with a graphical interface. A user story describes *who* wants *what* from the system, as well as *why* he wants it. For example:
+
+	As a researcher running simulations with Tool X based on experiment results, I want to be able to import experimental data via Python, in order to automate the integration between experiment and simulation with small scripts.
+
+As mentioned before, user stories should be assigned with a priority to guide the selection of stories and tasks for the next sprint.
+
 ## Organization of Features and Tasks in Github
 
 Features and tasks are represented by issues with respective labels, and the connection between a feature and a tasks is indicated by a reference from task to feature. Sprints and the backlog are represented by milestones. Bugreports are a special category of tasks that can be reported without a corresponding feature.
