@@ -1,7 +1,8 @@
 # Code
 Written code must be compliant to the [PEP 0008 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
 
-*Private* class attributes or functions should be preceeded by "__", e.g., "__foobar".
+*Private* class attributes or functions should be preceeded by "__".
+*Protected* class attributes or functions should be precced by "_".
 
 Additionally, type-checking should be performed where appropriate ([Issue #17](/qutech/qc-toolkit/issues/17)). To this aim, function parameters should be annotated according to [PEP 0484 -- Type Hints](https://www.python.org/dev/peps/pep-0484/). A @typecheck decorator will be implemented to facilitate (optional) run-time type checks and static type-checking tools such as [mypy](http://mypy-lang.org/) will be employed.
 
@@ -11,7 +12,8 @@ Small example:
         
         @typecheck()
         def __init__(self):
-            self.foo = 0   # public
+            self.x = 0     # public
+            self._foo = 7  # protected
             self.__bar = 1 # private
             self.someLongName =  "Obdulia Goodrum"
 
