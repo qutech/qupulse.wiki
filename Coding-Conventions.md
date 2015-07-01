@@ -15,10 +15,10 @@ Small example:
             self.x = 0     # public
             self._foo = 7  # protected
             self.__bar = 1 # private
-            self.someLongName =  "Obdulia Goodrum"
+            self.some_long_name =  "Obdulia Goodrum"
 
         @typecheck()
-        def calculate_stuff(self, arg1: int, arg2: List["Foo"] = None) -> List[float]:
+        def calculate_stuff(self, arg1: int, another_arg: List["Foo"] = None) -> List[float]:
             # some implementation
 
 # Documentation
