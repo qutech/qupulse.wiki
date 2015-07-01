@@ -1,6 +1,23 @@
 # Code
 Written code must be compliant to the [PEP 0008 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/).
+
+*Private* class attributes or functions should be preceeded by "__", e.g., "__foobar".
+
 Additionally, type-checking should be performed where appropriate ([Issue #17](/qutech/qc-toolkit/issues/17)). To this aim, function parameters should be annotated according to [PEP 0484 -- Type Hints](https://www.python.org/dev/peps/pep-0484/). A @typecheck decorator will be implemented to facilitate (optional) run-time type checks and static type-checking tools such as [mypy](http://mypy-lang.org/) will be employed.
+
+Small example:
+
+    class Foo(Bar):
+        
+        @typecheck()
+        def __init__(self):
+            self.foo = 0   # public
+            self.__bar = 1 # private
+            self.someLongName =  "Obdulia Goodrum"
+
+        @typecheck()
+        def calculate_stuff(self, arg1: int, arg2: List["Foo"] = None) -> List[float]:
+            # some implementation
 
 # Documentation
 Every package, module, class, method, attribute intended for public use should be documented according to [PEP 0257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/).
