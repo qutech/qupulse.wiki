@@ -1,9 +1,10 @@
+A brief overview of the policies our dependencies (seem to) have when it comes to increasing version numbers (and hence, which restriction should be put into setup.py, if any):
+
 major version release: a.y.z -> b.0.0
 minor version release: x.a.z -> x.b.0
 patch release: x.y.a -> x.y.b
 
 dependency version policies:
-- typing (?)
 - pytest ( https://docs.pytest.org/en/latest/changelog.html#changelog )
 	- minor releases do not change public api (except for deprecations); they might change internal api
 	- restrict major version
