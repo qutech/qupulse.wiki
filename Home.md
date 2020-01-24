@@ -1,2 +1,1 @@
-# Release plans
-The next upcoming release is 0.5.
+This wiki contains outdated information on the scope of the project. It was narrowed down and renamed from the original `qc-toolkit` which was planed to provide a full-stack experimental framework to `qupulse` and now only deals with control pulses and directly related things like measurements.
