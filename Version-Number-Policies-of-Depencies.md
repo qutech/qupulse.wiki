@@ -1,4 +1,4 @@
-A brief overview of the policies our dependencies (seem to) have when it comes to increasing version numbers (and hence, which restriction should be put into setup.py, if any):
+A brief overview of the policies our dependencies (seem to) have when it comes to increasing version numbers (and hence, which restriction should be put into setup.cfg, if any):
 
 major version release: a.y.z -> b.0.0
 minor version release: x.a.z -> x.b.0
